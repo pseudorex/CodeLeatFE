@@ -37,7 +37,7 @@ const Dashboard = () => {
       if (selectedDifficulty !== 'All') params.append('difficulty', selectedDifficulty.toLowerCase()); // assuming API expects lowercase
       if (selectedTopics.length > 0) params.append('tags', selectedTopics.join(','));
 
-      const baseUrl = "https://dorie-lunulate-breezily.ngrok-free.dev/question/search";
+      const baseUrl = "https://bet-able-pediatric-parents.trycloudflare.com/question/search";
       
       const response = await apiFetch(`${baseUrl}?${params.toString()}`);
 

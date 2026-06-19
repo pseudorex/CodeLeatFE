@@ -16,7 +16,7 @@ const SignupPage = () => {
     const handleSignup = async (e) => {
         e.preventDefault();
         try {
-            const response = await fetch("https://dorie-lunulate-breezily.ngrok-free.dev/auth/sign-up", {
+            const response = await fetch("https://bet-able-pediatric-parents.trycloudflare.com/auth/sign-up", {
                 method: "POST",
                 headers: { 
                     "Content-Type": "application/json",

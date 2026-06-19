@@ -19,7 +19,7 @@ const LoadingPage = () => {
 
             try {
                 // 2. Call your set-cookies endpoint
-                const response = await fetch(`https://dorie-lunulate-breezily.ngrok-free.dev/auth/set-cookies?verificationId=${verificationId}`, {
+                const response = await fetch(`https://bet-able-pediatric-parents.trycloudflare.com/auth/set-cookies?verificationId=${verificationId}`, {
                     method: 'GET',
                     credentials: 'include', // Crucial to allow the browser to save the cookies
                     headers: {

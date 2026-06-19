@@ -20,7 +20,7 @@ const VerifyOtpPage = () => {
             return navigate('/signup');
         }
         try {
-            const response = await fetch("https://dorie-lunulate-breezily.ngrok-free.dev/auth/resend-otp", {
+            const response = await fetch("https://bet-able-pediatric-parents.trycloudflare.com/auth/resend-otp", {
                 method: "POST",
                 headers: { 
                     "Content-Type": "application/json",
@@ -56,7 +56,7 @@ const VerifyOtpPage = () => {
 
         setLoading(true);
         try {
-            const response = await fetch("https://dorie-lunulate-breezily.ngrok-free.dev/auth/verify-otp", {
+            const response = await fetch("https://bet-able-pediatric-parents.trycloudflare.com/auth/verify-otp", {
                 method: "POST",
                 headers: { 
                     "Content-Type": "application/json",

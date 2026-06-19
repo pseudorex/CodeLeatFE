@@ -37,7 +37,7 @@ const DataUploader = () => {
 
                 // Now processedProblem contains purely strings, perfect for JSON upload
                 await axios.post(
-                    "https://dorie-lunulate-breezily.ngrok-free.dev/data/load", 
+                    "https://bet-able-pediatric-parents.trycloudflare.com/data/load", 
                     processedProblem, 
                     {
                         headers: {

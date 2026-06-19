@@ -27,7 +27,7 @@ const ResetPasswordPage = () => {
 
         setLoading(true);
         try {
-            const response = await fetch("https://dorie-lunulate-breezily.ngrok-free.dev/auth/reset-password", {
+            const response = await fetch("https://bet-able-pediatric-parents.trycloudflare.com/auth/reset-password", {
                 method: "POST",
                 headers: { 
                     "Content-Type": "application/json",

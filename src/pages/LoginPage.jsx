@@ -19,7 +19,7 @@ const LoginPage = () => {
         e.preventDefault();
         setLoading(true);
         try {
-            const response = await fetch("https://dorie-lunulate-breezily.ngrok-free.dev/auth/login", {
+            const response = await fetch("https://bet-able-pediatric-parents.trycloudflare.com/auth/login", {
                 method: "POST",
                 headers: { 
                     "Content-Type": "application/json",
@@ -53,7 +53,7 @@ const LoginPage = () => {
     };
 
     const handleGoogleLogin = () => {
-        window.location.href = "https://dorie-lunulate-breezily.ngrok-free.dev/oauth2/authorization/google";
+        window.location.href = "https://bet-able-pediatric-parents.trycloudflare.com/oauth2/authorization/google";
     };
 
     // --- New Forgot Password Logic ---
@@ -66,7 +66,7 @@ const LoginPage = () => {
         }
 
         try {
-            const response = await fetch("https://dorie-lunulate-breezily.ngrok-free.dev/auth/forgot-password", {
+            const response = await fetch("https://bet-able-pediatric-parents.trycloudflare.com/auth/forgot-password", {
                 method: "POST",
                 headers: { 
                     "Content-Type": "application/json",
